@@ -5,19 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Golden Oil Trade — Ukrainian Sunflower Oil Producer & Exporter</title>
   <meta name="description" content="Golden Oil Trade is a Ukrainian producer and exporter of refined, bleached and deodorized sunflower oil. Up to 1,000 t/month, private label, retail and bulk, ISO, HACCP, FSSC 22000, IFS, BRC, Halal and Kosher certified.">
-  <link rel="icon" href="assets/logo.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Marcellus&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html">
-      <img src="assets/logo.png" alt="Golden Oil Trade logo">
-      <span class="brand-name">Golden Oil Trade<small>Ukrainian Sunflower Oil</small></span>
+    <a class="brand" href="index.html" aria-label="Anna-Maria by Golden Oil Trade — home">
+      <span class="am-logo"><span class="am-name">Anna-Maria</span><span class="am-rule"><svg viewBox="0 0 40 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 2c4.5 4.5 4.5 12 0 20c-4.5-8-4.5-15.5 0-20z"/><path d="M20 23c-6-.5-11.5-5-13-11c6 0 10.5 4.5 13 11z"/><path d="M20 23c6-.5 11.5-5 13-11c-6 0-10.5 4.5-13 11z"/></svg></span><span class="am-tag">Perfect Products</span></span>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav">
@@ -30,25 +29,18 @@
 
 <main>
   <!-- HERO -->
-  <section class="hero">
-    <svg class="shapes" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path d="M1440 0 L1440 720 L760 720 L980 520 L860 470 L1120 250 L1010 210 Z" fill="#ffd500"/>
-      <path d="M1180 0 L1440 0 L1440 160 L1300 300 L1360 120 Z" fill="#0b0b0c"/>
-      <path d="M1010 210 L1120 250 L860 470 L980 520 L760 720 L690 720 L900 540 L780 490 L1040 270 Z" fill="#0b0b0c"/>
-      <path d="M0 560 L260 470 L200 560 L420 520 L300 720 L0 720 Z" fill="#003f87"/>
-      <path d="M-40 640 L180 580 L120 660 L300 640 L260 720 L-40 720 Z" fill="#ffd500"/>
-    </svg>
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">Producer &amp; Exporter · Ukraine</span>
-        <h1>Golden Oil Trade <span>Sunflower oil from Ukraine</span></h1>
-        <p class="lead">High-quality refined, bleached and deodorized sunflower oil for importers, distributors, wholesalers and the food industry worldwide.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="contact.html">Request a quotation</a>
-          <a class="btn btn-ghost" href="#certifications">Our certifications</a>
-        </div>
+  <section class="photo-hero" style="--img:url('https://images.pexels.com/photos/19323014/pexels-photo-19323014.jpeg?auto=compress&cs=tinysrgb&w=2200')">
+    <div class="wrap">
+      <span class="eyebrow">Producer &amp; Exporter · Ukraine</span>
+      <h1>Golden Oil Trade <span>Sunflower oil from Ukraine</span></h1>
+      <p class="lead">High-quality refined, bleached and deodorized sunflower oil for importers, distributors, wholesalers and the food industry worldwide.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Request a quotation</a>
+        <a class="btn btn-ghost" href="#certifications">Our certifications</a>
       </div>
-      <div class="hero-logo"><img src="assets/logo.png" alt="Golden Oil Trade sunflower emblem"></div>
+    </div>
+    <div class="hero-badge" aria-hidden="true">
+      <div><b>1,000 t</b>per month</div><span class="sep"></span><div><b>7</b>certifications</div>
     </div>
   </section>
 
@@ -61,6 +53,35 @@
       <div class="stat"><b>FCA</b><span>Delivery terms — Ukraine</span></div>
     </div>
   </div>
+
+  <!-- FIELD TO BOTTLE -->
+  <section id="journey" class="bg-cream">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">From field to bottle</div>
+        <h2>Grown under the Ukrainian sun</h2>
+        <p>Ukraine's black-soil plains are among the world's great sunflower regions. We turn that harvest into clean, golden oil, ready for your shelves or your production line.</p>
+      </div>
+      <div class="journey">
+        <figure>
+          <img src="https://images.pexels.com/photos/26599664/pexels-photo-26599664.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Field of sunflowers in full bloom" loading="lazy">
+          <figcaption><span class="num">01</span><b>The fields</b><span>Endless sunflower fields in full summer bloom.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.pexels.com/photos/17075355/pexels-photo-17075355.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Combine harvester working a field" loading="lazy">
+          <figcaption><span class="num">02</span><b>The harvest</b><span>Modern combines bring in the ripe seed at its best.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.pexels.com/photos/34313442/pexels-photo-34313442.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Close-up of sunflower seeds" loading="lazy">
+          <figcaption><span class="num">03</span><b>The seed</b><span>Selected seed, pressed and fully refined.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/anna-maria-label.jpg" alt="Anna-Maria sunflower oil label" loading="lazy" style="object-position:70% 50%">
+          <figcaption><span class="num">04</span><b>The oil</b><span>RBD sunflower oil — own brand, private label or bulk.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <!-- ABOUT -->
   <section id="about">
@@ -159,13 +180,27 @@
     </div>
   </section>
 
+  <!-- PHOTO BAND -->
+  <div class="photo-band" style="--img:url('https://images.pexels.com/photos/17843985/pexels-photo-17843985.jpeg?auto=compress&cs=tinysrgb&w=2200')">
+    <div class="wrap">
+      <p class="quote">"Every bottle starts in a <em>Ukrainian sunflower field</em> — and ends with a partner who can rely on us."</p>
+      <p class="by">Golden Oil Trade · Anna-Maria</p>
+    </div>
+  </div>
+
   <!-- DELIVERY & PAYMENT -->
   <section id="terms">
     <div class="wrap">
-      <div class="section-head">
-        <div class="kicker">Delivery &amp; payment terms</div>
-        <h2>Simple, transparent procedure</h2>
-        <p>Delivery terms: <b>FCA – Ukraine</b>. The goods are loaded onto the buyer's truck at our facility.</p>
+      <div class="photo-split" style="margin-bottom:56px">
+        <div class="section-head" style="margin-bottom:0">
+          <div class="kicker">Delivery &amp; payment terms</div>
+          <h2>Simple, transparent procedure</h2>
+          <p>Delivery terms: <b>FCA – Ukraine</b>. The goods are loaded onto the buyer's truck at our facility, and you receive photo confirmation of every loading.</p>
+        </div>
+        <div class="frame">
+          <img src="https://images.pexels.com/photos/19327950/pexels-photo-19327950.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Combine harvester unloading into a truck" loading="lazy">
+          <span class="tag">FCA – Ukraine</span>
+        </div>
       </div>
       <div class="steps">
         <div class="step"><p>The buyer places an order and confirms the commercial terms.</p></div>
@@ -205,10 +240,6 @@
 
   <!-- CTA -->
   <div class="cta-band">
-    <svg class="shapes" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path d="M900 0 L1440 0 L1440 420 L1100 420 L1260 260 L1120 220 L1300 60 Z" fill="#0057b7"/>
-      <path d="M1300 60 L1120 220 L1260 260 L1100 420 L1040 420 L1190 280 L1050 240 L1250 70 Z" fill="#0b0b0c"/>
-    </svg>
     <div class="wrap">
       <div class="cta-box">
         <h2>Let's build a long-term partnership</h2>
@@ -223,7 +254,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <div class="footer-brand"><img src="assets/logo.png" alt=""><b>Golden Oil Trade</b></div>
+        <div class="footer-brand"><span class="am-logo light lg"><span class="am-name">Anna-Maria</span><span class="am-rule"><svg viewBox="0 0 40 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M20 2c4.5 4.5 4.5 12 0 20c-4.5-8-4.5-15.5 0-20z"/><path d="M20 23c-6-.5-11.5-5-13-11c6 0 10.5 4.5 13 11z"/><path d="M20 23c6-.5 11.5-5 13-11c-6 0-10.5 4.5-13 11z"/></svg></span><span class="am-tag">Perfect Products</span></span><span class="company">Golden Oil Trade LLC</span></div>
         <p>Ukrainian sunflower oil production &amp; export. RBD sunflower oil in retail packaging and bulk, own brand and private label.</p>
       </div>
       <div>
@@ -244,7 +275,7 @@
         </ul>
       </div>
     </div>
-    <div class="copyright"><span>© <span class="year">2026</span> Golden Oil Trade. All rights reserved.</span><span>Made in Ukraine 🇺🇦</span></div>
+    <div class="copyright"><span>© <span class="year">2026</span> Golden Oil Trade. All rights reserved.</span><span>Made in Ukraine 🇺🇦 · <span class="photo-credit">Field photos: Pexels</span></span></div>
   </div>
 </footer>
 
