@@ -10,33 +10,28 @@
   document.querySelectorAll('.year').forEach(function (el) {
     el.textContent = new Date().getFullYear();
   });
-  // Contact form (Web3Forms): send via fetch, then go to the thank-you page
+  // Contact form (FormSubmit): send via fetch, then go to the thank-you page
   var form = document.getElementById('inquiry');
   if (form) {
     var status = document.getElementById('form-status');
     var showStatus = function (msg) { status.textContent = msg; status.classList.remove('hidden'); };
-    var key = form.querySelector('[name="access_key"]').value;
-    var configured = key && key.indexOf('YOUR_') !== 0;
-    if (!configured) {
-      showStatus('The online form is being set up and cannot send messages yet. Please check back shortly.');
-      form.querySelector('button[type="submit"]').disabled = true;
-    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (!configured) return;
       var btn = form.querySelector('button[type="submit"]');
       btn.disabled = true; btn.textContent = 'Sending…';
       var data = Object.fromEntries(new FormData(form));
       var topic = form.querySelector('#topic');
-      data.subject = 'Website inquiry: ' + (topic.options[topic.selectedIndex].text || 'General');
-      fetch(form.action, {
+      data._subject = 'Website inquiry: ' + (topic.options[topic.selectedIndex].text || 'General') + ' — ' + (data.company || '');
+      data._replyto = data.email;
+      fetch(form.getAttribute('data-endpoint'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json(); }).then(function (res) {
-        if (res.success) { location.href = 'thanks.html'; }
-        else { throw new Error(res.message); }
-      }).catch(function () {
+        if (String(res.success) === 'true') { location.href = 'thanks.html'; }
+        else { throw new Error(res.message || 'failed'); }
+      }).catch(function (err) {
+        console.warn('Form error:', err && err.message);
         showStatus('Sorry, your message could not be sent. Please try again in a few minutes.');
         btn.disabled = false; btn.textContent = 'Send inquiry';
       });

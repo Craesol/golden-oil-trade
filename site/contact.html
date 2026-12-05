@@ -53,14 +53,18 @@
           <div class="use-case"><div class="n">06</div><div><h3>Order, delivery &amp; payment questions</h3><p>How FCA – Ukraine loading works, scheduling trucks, and our payment procedure.</p></div></div>
         </div>
         <div class="note"><b>Good to know:</b> we work with businesses only and do not sell to private consumers. Including your estimated monthly volume, packaging and destination country helps us send an accurate offer faster.</div>
+        <div class="hq">
+          <span class="pin"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <div><b>Headquarters</b><address>Golden Oil Trade<br>78 Yaroslava Mudroho Street<br>Chernivtsi, Ukraine</address></div>
+        </div>
       </div>
 
-      <form class="inquiry" id="inquiry" name="inquiry" method="POST" action="https://api.web3forms.com/submit">
-        <!-- Web3Forms: paste the access key from web3forms.com below -->
-        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
-        <input type="hidden" name="subject" value="New inquiry from goldenoiltrade website">
-        <input type="hidden" name="from_name" value="Golden Oil Trade website">
-        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+      <!-- Form delivery: FormSubmit (formsubmit.co). TEST address for now; replace the e-mail in data-endpoint for production. -->
+      <form class="inquiry" id="inquiry" name="inquiry" method="POST" action="https://formsubmit.co/traducto@gmail.com" data-endpoint="https://formsubmit.co/ajax/traducto@gmail.com">
+        <input type="hidden" name="_subject" value="New inquiry — Golden Oil Trade website">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
 
         <h2 style="font-size:1.7rem">Send an inquiry</h2>
         <p class="note hidden" id="form-status" role="status" style="margin-top:0"></p>
@@ -156,9 +160,14 @@
           <li>Up to 1,000 t / month</li>
           <li>Retail &amp; bulk / flexitank</li>
         </ul>
+        <h4 style="margin-top:22px">Headquarters</h4>
+        <ul>
+          <li>78 Yaroslava Mudroho Street</li>
+          <li>Chernivtsi, Ukraine</li>
+        </ul>
       </div>
     </div>
-    <div class="copyright"><span>© <span class="year">2026</span> Golden Oil Trade. All rights reserved.</span><span>Made in Ukraine 🇺🇦 · <span class="photo-credit">Field photos: Pexels</span></span></div>
+    <div class="copyright"><span>© <span class="year">2026</span> Golden Oil Trade. All rights reserved.</span><span>Made in Ukraine 🇺🇦 · <span class="photo-credit">Photos: Pexels; harvest photos by <a href="https://commons.wikimedia.org/wiki/File:Saints-en-Puisaye-FR-89-moisson_2019_tournesol-04.jpg">François Goglins</a> and <a href="https://commons.wikimedia.org/wiki/File:Combine_harvester_for_collecting_sunflower_seeds,_in_Siena_countryside.jpg">Albarubescens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons</span></span></div>
   </div>
 </footer>
 
