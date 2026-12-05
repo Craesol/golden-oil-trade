@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Golden Oil Trade</title>
+  <meta name="description" content="Contact Golden Oil Trade for sunflower oil quotations, specifications, export documentation, private label and long-term supply proposals.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="Golden Oil Trade logo">
+      <span class="brand-name">Golden Oil Trade<small>Ukrainian Sunflower Oil</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="team.html">Team</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero page-hero">
+    <svg class="shapes" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M1440 0 L1440 520 L880 520 L1080 360 L960 320 L1200 140 L1100 100 Z" fill="#ffd500"/>
+      <path d="M1100 100 L1200 140 L960 320 L1080 360 L880 520 L810 520 L1000 380 L880 340 L1130 150 Z" fill="#0b0b0c"/>
+      <path d="M0 420 L240 360 L190 430 L380 400 L300 520 L0 520 Z" fill="#003f87"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow">Contact &amp; business inquiries</span>
+      <h1>Let's talk <span>sunflower oil</span></h1>
+      <p class="lead">For product information, quotations, specifications and cooperation proposals, send us a message and we will reply personally.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap contact-layout">
+      <div>
+        <div class="section-head" style="margin-bottom:28px">
+          <div class="kicker">When to use this form</div>
+          <h2>How we can help</h2>
+          <p>The form is meant for business inquiries from importers, distributors, wholesalers and food-industry companies. Use it in any of these cases:</p>
+        </div>
+        <div class="use-cases">
+          <div class="use-case"><div class="n">01</div><div><h3>Price quotation</h3><p>Prices follow the market, so we quote individually. Tell us the volume, packaging and order frequency you need.</p></div></div>
+          <div class="use-case"><div class="n">02</div><div><h3>Product information &amp; specifications</h3><p>Technical specifications of our RBD sunflower oil, available packaging (0.9 L – 20 L) and bulk / flexitank options.</p></div></div>
+          <div class="use-case"><div class="n">03</div><div><h3>Certificates &amp; export documents</h3><p>Copies of our ISO, HACCP, FSSC 22000, IFS, BRC, Halal and Kosher certificates, COA or Certificate of Origin.</p></div></div>
+          <div class="use-case"><div class="n">04</div><div><h3>Private label manufacturing</h3><p>Producing sunflower oil under your own brand, with your label and packaging requirements.</p></div></div>
+          <div class="use-case"><div class="n">05</div><div><h3>Long-term supply &amp; partnerships</h3><p>Regular or large-volume contracts, distribution agreements and other cooperation proposals.</p></div></div>
+          <div class="use-case"><div class="n">06</div><div><h3>Order, delivery &amp; payment questions</h3><p>How FCA – Ukraine loading works, scheduling trucks, and our payment procedure.</p></div></div>
+        </div>
+        <div class="note"><b>Good to know:</b> we work with businesses only and do not sell to private consumers. Including your estimated monthly volume, packaging and destination country helps us send an accurate offer faster.</div>
+      </div>
+
+      <form class="inquiry" id="inquiry" name="inquiry" method="POST" action="https://api.web3forms.com/submit">
+        <!-- Web3Forms: paste the access key from web3forms.com below -->
+        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="subject" value="New inquiry from goldenoiltrade website">
+        <input type="hidden" name="from_name" value="Golden Oil Trade website">
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off">
+
+        <h2 style="font-size:1.7rem">Send an inquiry</h2>
+        <p class="note hidden" id="form-status" role="status" style="margin-top:0"></p>
+
+        <div class="field">
+          <label for="topic">Reason for contacting us <span class="req">*</span></label>
+          <select id="topic" name="topic" required>
+            <option value="">Select…</option>
+            <option value="quotation">Price quotation</option>
+            <option value="specifications">Product information &amp; specifications</option>
+            <option value="documents">Certificates &amp; export documents</option>
+            <option value="private-label">Private label manufacturing</option>
+            <option value="partnership">Long-term supply / partnership</option>
+            <option value="logistics">Order, delivery &amp; payment questions</option>
+            <option value="other">Other business inquiry</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field"><label for="name">Full name <span class="req">*</span></label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="company">Company <span class="req">*</span></label><input id="company" name="company" autocomplete="organization" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="email">Business email <span class="req">*</span></label><input id="email" type="email" name="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" name="phone" autocomplete="tel"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="country">Destination country <span class="req">*</span></label><input id="country" name="country" autocomplete="country-name" required></div>
+          <div class="field">
+            <label for="business">Type of business</label>
+            <select id="business" name="business">
+              <option value="">Select…</option>
+              <option>Importer</option>
+              <option>Distributor</option>
+              <option>Wholesaler</option>
+              <option>Retail chain</option>
+              <option>Food industry / manufacturer</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="packaging">Packaging of interest</label>
+            <select id="packaging" name="packaging">
+              <option value="">Select…</option>
+              <option>0.9 L</option>
+              <option>1 L</option>
+              <option>3 L</option>
+              <option>5 L</option>
+              <option>10 L</option>
+              <option>20 L</option>
+              <option>Bulk</option>
+              <option>Flexitank</option>
+              <option>Several / not sure yet</option>
+            </select>
+          </div>
+          <div class="field"><label for="volume">Estimated volume (t / month)</label><input id="volume" name="volume" placeholder="e.g. 50"></div>
+        </div>
+        <div class="field">
+          <label for="message">Message <span class="req">*</span></label>
+          <textarea id="message" name="message" required placeholder="Tell us about your requirements: specifications, order frequency, brand (own or private label), timing…"></textarea>
+        </div>
+        <div class="field">
+          <label class="checkbox"><input type="checkbox" name="consent" required> I agree that Golden Oil Trade may use these details to reply to my inquiry.</label>
+        </div>
+        <button class="btn btn-primary" type="submit">Send inquiry</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/logo.png" alt=""><b>Golden Oil Trade</b></div>
+        <p>Ukrainian sunflower oil production &amp; export. RBD sunflower oil in retail packaging and bulk, own brand and private label.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#certifications">Certifications</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Trade terms</h4>
+        <ul>
+          <li>Delivery: FCA – Ukraine</li>
+          <li>Up to 1,000 t / month</li>
+          <li>Retail &amp; bulk / flexitank</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright"><span>© <span class="year">2026</span> Golden Oil Trade. All rights reserved.</span><span>Made in Ukraine 🇺🇦</span></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
