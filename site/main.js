@@ -11,6 +11,10 @@
     el.textContent = new Date().getFullYear();
   });
   // Contact form (FormSubmit): send via fetch, then go to the thank-you page
+  var UK = document.documentElement.lang === 'uk';
+  var T = UK
+    ? { sending: 'Надсилання…', send: 'Надіслати запит', subject: 'Запит із сайту (UA): ', other: 'Загальне', error: 'На жаль, не вдалося надіслати повідомлення. Спробуйте ще раз за кілька хвилин.' }
+    : { sending: 'Sending…', send: 'Send inquiry', subject: 'Website inquiry: ', other: 'General', error: 'Sorry, your message could not be sent. Please try again in a few minutes.' };
   var form = document.getElementById('inquiry');
   if (form) {
     var status = document.getElementById('form-status');
@@ -18,10 +22,10 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var btn = form.querySelector('button[type="submit"]');
-      btn.disabled = true; btn.textContent = 'Sending…';
+      btn.disabled = true; btn.textContent = T.sending;
       var data = Object.fromEntries(new FormData(form));
       var topic = form.querySelector('#topic');
-      data._subject = 'Website inquiry: ' + (topic.options[topic.selectedIndex].text || 'General') + ' — ' + (data.company || '');
+      data._subject = T.subject + (topic.options[topic.selectedIndex].text || T.other) + ' — ' + (data.company || '');
       data._replyto = data.email;
       fetch(form.getAttribute('data-endpoint'), {
         method: 'POST',
@@ -32,8 +36,8 @@
         else { throw new Error(res.message || 'failed'); }
       }).catch(function (err) {
         console.warn('Form error:', err && err.message);
-        showStatus('Sorry, your message could not be sent. Please try again in a few minutes.');
-        btn.disabled = false; btn.textContent = 'Send inquiry';
+        showStatus(T.error);
+        btn.disabled = false; btn.textContent = T.send;
       });
     });
   }

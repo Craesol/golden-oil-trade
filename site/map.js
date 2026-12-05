@@ -3,7 +3,9 @@
   var el = document.getElementById('world-map');
   if (!el || !window.d3 || !window.topojson) return;
 
-  var origin = { name: 'Ukraine (Chernivtsi)', coords: [25.94, 48.29] };
+  var UK = document.documentElement.lang === 'uk';
+  var ukNames = { '840': 'США', '124': 'Канада', '724': 'Іспанія', '250': 'Франція', '056': 'Бельгія', '276': 'Німеччина', '040': 'Австрія', '380': 'Італія', '300': 'Греція', '578': 'Норвегія', '376': 'Ізраїль', '784': 'ОАЕ', '178': 'Конго', '458': 'Малайзія' };
+  var origin = { name: UK ? 'Україна (Чернівці)' : 'Ukraine (Chernivtsi)', coords: [25.94, 48.29] };
   // id = ISO 3166-1 numeric, as used by world-atlas
   var markets = [
     { name: 'USA', l: [9,4,"start"], id: '840', coords: [-98, 39] },
@@ -21,6 +23,7 @@
     { name: 'Congo', l: [9,4,"start"], id: '178', coords: [15.3, -0.8] },
     { name: 'Malaysia', l: [9,4,"start"], id: '458', coords: [101.7, 3.6] }
   ];
+  if (UK) markets.forEach(function (m) { m.name = ukNames[m.id] || m.name; });
   var ids = new Set(markets.map(function (m) { return m.id; }));
 
   var W = 960, H = 470;
@@ -71,7 +74,7 @@
     });
 
     var eu = projection([-14, 46]);
-    svg.append('text').attr('class', 'wm-eu').attr('x', eu[0]).attr('y', eu[1]).attr('text-anchor', 'end').text('Europe: 7 countries');
+    svg.append('text').attr('class', 'wm-eu').attr('x', eu[0]).attr('y', eu[1]).attr('text-anchor', 'end').text(UK ? 'Європа: 7 країн' : 'Europe: 7 countries');
     var go = svg.append('g').attr('class', 'wm-origin').attr('transform', 'translate(' + o[0] + ',' + o[1] + ')');
     go.append('title').text(origin.name);
     go.append('circle').attr('r', 16).attr('class', 'wm-pulse ua');
