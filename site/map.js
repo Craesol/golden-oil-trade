@@ -26,8 +26,14 @@
   if (UK) markets.forEach(function (m) { m.name = ukNames[m.id] || m.name; });
   var ids = new Set(markets.map(function (m) { return m.id; }));
 
-  var W = 960, H = 470;
-  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('preserveAspectRatio', 'xMidYMid meet');
+  // Zoom to the export area (North America → Malaysia, Norway → Congo) instead of the whole globe
+  var W = 960, PAD = 18;
+  var focus = { type: 'MultiPoint', coordinates: [[-126, 62], [-126, 22], [114, -9], [114, 62], [20, 66]] };
+  var projection = d3.geoNaturalEarth1().rotate([-10, 0]).fitWidth(W - 2 * PAD, focus);
+  var fb = d3.geoPath(projection).bounds(focus);
+  var H = Math.round(fb[1][1] - fb[0][1] + 2 * PAD);
+  projection.fitExtent([[PAD, PAD], [W - PAD, H - PAD]], focus);
+  var svg = d3.select(el).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('preserveAspectRatio', 'xMidYMid meet').style('overflow', 'hidden');
   var defs = svg.append('defs');
   var g1 = defs.append('linearGradient').attr('id', 'mk-fill').attr('x1', 0).attr('y1', 0).attr('x2', 1).attr('y2', 1);
   g1.append('stop').attr('offset', '0%').attr('stop-color', '#fdbb1a');
@@ -36,7 +42,6 @@
   g2.append('stop').attr('offset', '0%').attr('stop-color', '#ee8216');
   g2.append('stop').attr('offset', '100%').attr('stop-color', '#c45a08');
 
-  var projection = d3.geoNaturalEarth1().rotate([-10, 0]).fitExtent([[6, 6], [W - 6, H - 6]], { type: 'Sphere' });
   var path = d3.geoPath(projection);
 
   svg.append('path').datum({ type: 'Sphere' }).attr('class', 'wm-sphere').attr('d', path);
